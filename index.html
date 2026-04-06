@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap 4 Form Controls Demo</title>
+  <!-- Bootstrap 4 CDN -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+
+  <h2>Bootstrap 4 Form Controls</h2>
+
+  <!-- Input -->
+  <h4>Bootstrap Input</h4>
+  <input type="text" class="form-control mb-3" placeholder="Enter text">
+
+  <!-- Textarea -->
+  <h4>Bootstrap Textarea</h4>
+  <textarea class="form-control mb-3" rows="3" placeholder="Enter message"></textarea>
+
+  <!-- Checkboxes -->
+  <h4>Bootstrap Checkboxes</h4>
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" id="check1">
+    <label class="form-check-label" for="check1">Option 1</label>
+  </div>
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" id="check2">
+    <label class="form-check-label" for="check2">Option 2</label>
+  </div>
+
+  <!-- Inline Checkboxes -->
+  <h4>Inline Checkboxes</h4>
+  <div class="form-check form-check-inline">
+    <input class="form-check-input" type="checkbox" id="inlineCheck1">
+    <label class="form-check-label" for="inlineCheck1">A</label>
+  </div>
+  <div class="form-check form-check-inline">
+    <input class="form-check-input" type="checkbox" id="inlineCheck2">
+    <label class="form-check-label" for="inlineCheck2">B</label>
+  </div>
+
+  <!-- Radio Buttons -->
+  <h4>Bootstrap Radio Buttons</h4>
+  <div class="form-check">
+    <input class="form-check-input" type="radio" name="radioGroup" id="radio1">
+    <label class="form-check-label" for="radio1">Radio 1</label>
+  </div>
+  <div class="form-check">
+    <input class="form-check-input" type="radio" name="radioGroup" id="radio2">
+    <label class="form-check-label" for="radio2">Radio 2</label>
+  </div>
+
+  <!-- Select List -->
+  <h4>Bootstrap Select List</h4>
+  <select class="form-control mb-3">
+    <option>Choose...</option>
+    <option>Option 1</option>
+    <option>Option 2</option>
+  </select>
+
+  <!-- Form Control Sizing -->
+  <h4>Form Control Sizing</h4>
+  <input class="form-control form-control-lg mb-2" type="text" placeholder="Large input">
+  <input class="form-control mb-2" type="text" placeholder="Default input">
+  <input class="form-control form-control-sm mb-2" type="text" placeholder="Small input">
+
+  <!-- Form Control with Plain Text -->
+  <h4>Form Control with Plain Text</h4>
+  <form>
+    <div class="form-group row">
+      <label class="col-sm-2 col-form-label">Email</label>
+      <div class="col-sm-10">
+        <input type="text" readonly class="form-control-plaintext" value="student@example.com">
+      </div>
+    </div>
+  </form>
+
+  <!-- File Input -->
+  <h4>Form Control File</h4>
+  <div class="form-group">
+    <label for="formFile">Upload File</label>
+    <input type="file" class="form-control-file" id="formFile">
+  </div>
+
+  <!-- Range Input -->
+  <h4>Form Control Range</h4>
+  <div class="form-group">
+    <label for="formRange">Volume</label>
+    <input type="range" class="form-control-range" id="formRange">
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
